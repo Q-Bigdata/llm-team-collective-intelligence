@@ -2,6 +2,8 @@
 
 Code, procedural task generators, raw episode transcripts, and offline analysis scripts for reproducing all statistical results, tables, and figures in the study.
 
+Permanent archival record (all versions): [https://doi.org/10.5281/zenodo.25768283](https://doi.org/10.5281/zenodo.25768283) (`v1.0.0` snapshot: [10.5281/zenodo.25768284](https://doi.org/10.5281/zenodo.25768284)).
+
 ## Repository layout
 
 - `code/battery.py`: Procedural generators and exact scoring functions for the six battery tasks (`GEN`, `MAT`, `LOG`, `EST`, `PLAN`, `NEG`), the scheduling criterion (`CRIT`), and the higher-order false-belief task (`TOM`).
